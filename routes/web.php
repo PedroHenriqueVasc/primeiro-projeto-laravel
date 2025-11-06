@@ -10,7 +10,4 @@ Route::get('/', function () {
 
 Route::view('/dashboard', 'dashboard');
 
-Route::prefix('aluno')->group(function(){
-    Route::get('/listar', [AlunoController::class, 'listar']);
-    // Route::view('/listar', 'listar_alunos');
-});
+Route::resource('alunos', AlunoController::class);
